@@ -29,7 +29,8 @@ un clic l'installe. L'historique et les réglages sont conservés (`%APPDATA%\Ai
 
 ## Signaler un problème
 
-Dans le menu ☰ du meter :
+Par défaut, le meter n'écrit aucun journal de diagnostic. Avant de refaire ce qui pose problème,
+coche **⚙ → Options → Journaux de diagnostic**. Ensuite, dans le menu ☰ du meter :
 1. **● Enregistrer le trafic du jeu**, refais le combat qui pose problème, puis arrête
    l'enregistrement (facultatif, mais ça aide beaucoup) ;
 2. **Créer un rapport de diagnostic** : un fichier `.zip` apparaît sur ton Bureau, envoie-le
